@@ -1,0 +1,17 @@
+---
+description: Firebase client SDK usage behind data layer
+globs:
+  - "**/data/**"
+  - "**/services/**"
+  - "**/*_repository*.dart"
+  - "**/*_datasource*.dart"
+alwaysApply: false
+---
+
+# Firebase Client
+
+- Firebase Auth / Firestore / Storage only inside `data/` and `lib/src/services/`.
+- Domain repositories stay abstract; implementations live in `data/`.
+- Map Firebase exceptions to domain `Failure` — never leak `FirebaseException` to presentation.
+- Prefer mappers between DTOs and domain entities.
+- Document expected security rules in `docs/flows/firebase-flows/` when changing read/write patterns.

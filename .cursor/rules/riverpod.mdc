@@ -1,0 +1,16 @@
+---
+description: Riverpod state management conventions
+globs:
+  - "**/presentation/providers/**"
+  - "**/*_provider.dart"
+alwaysApply: false
+---
+
+# Riverpod
+
+- Manual providers only — no `@riverpod` / `riverpod_generator`.
+- `ref.watch` in `build()`; `ref.read` in callbacks — never `ref.read` in `build()`.
+- Providers under `lib/src/features/<feature>/presentation/providers/`.
+- Controllers call use cases / repository contracts — not Firebase or datasources.
+- One root `ProviderScope`; do not nest another.
+- Prefer `ConsumerWidget` / `ConsumerStatefulWidget` for reactive screens.

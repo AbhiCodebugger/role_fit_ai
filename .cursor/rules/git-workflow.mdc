@@ -1,0 +1,13 @@
+---
+description: Git branches, atomic commits, and push safety
+alwaysApply: true
+---
+
+# Git Workflow
+
+- Default branch: `main` (protected). Feature work on `feat/`, `fix/`, `docs/`, `chore/`, `ci/` branches.
+- One feature/fix → one branch → one PR. See `.cursor/skills/git-workflow/SKILL.md`.
+- Use Conventional Commits; split impl / tests / docs into separate commits.
+- Commit only when the user requests (or when fixing CI on an open PR).
+- Never force-push `main`, never skip hooks, never commit secrets (`.env`, credentials).
+- Before PR: run `flutter analyze` and `flutter test` (same as CI). See `.cursor/skills/ci-cd/SKILL.md`.

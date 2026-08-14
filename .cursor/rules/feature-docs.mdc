@@ -1,0 +1,12 @@
+---
+description: Required feature and screen flow documentation
+globs: docs/flows/**
+alwaysApply: false
+---
+
+# Feature / Screen Docs
+
+- Feature doc: `docs/flows/features/<feature>.md` (domain, use cases, dependencies).
+- Screen doc: `docs/flows/component-flows/screens/<screen>.md` (composition, providers, routes).
+- Required sections: Overview, Mermaid, Components Involved, Change Impact, Related Flows.
+- Use templates in `.cursor/templates/`. Firebase client flows go under `docs/flows/firebase-flows/`.

@@ -1,0 +1,13 @@
+---
+description: Phase workflow, skill usage, and no-skip tests/docs
+alwaysApply: true
+---
+
+# Project Orchestration
+
+- Read `AGENTS.md` / `CLAUDE.md` and relevant `.cursor/skills/*/SKILL.md` before implementing.
+- For feature work, follow phases 0–7 in `.cursor/agents/task-orchestrator.md`. Do not skip tests (phase 4) or docs (phase 5).
+- Prefer the matching agent under `.cursor/agents/` for each phase.
+- Consult `docs/flows/` before grepping source; update feature + screen docs after architecture changes.
+- Stack: Clean Architecture by feature (`lib/src/features/`), Riverpod, go_router, Firebase client SDK, Dio, service singletons.
+- Git: feature branches, atomic commits per `.cursor/skills/git-workflow/`. CI: analyze + test before PR per `.cursor/skills/ci-cd/`.

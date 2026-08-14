@@ -1,0 +1,19 @@
+---
+description: Per-feature unit and provider testing requirements
+globs:
+  - "test/**"
+  - "**/*_test.dart"
+alwaysApply: false
+---
+
+# Feature Testing
+
+Every feature must include:
+
+1. Use-case unit tests (mocked repositories)
+2. Provider/controller tests (mocked use cases or repos)
+3. Repository tests (mocked datasources/services)
+
+- Mirror `lib/src/features/<feature>/` under `test/features/<feature>/`.
+- Prefer fakes/mocks over hitting real Firebase in unit tests.
+- Widget tests are encouraged, not a substitute for use-case/provider coverage.

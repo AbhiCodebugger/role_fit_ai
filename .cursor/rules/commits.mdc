@@ -1,0 +1,18 @@
+---
+description: Conventional commit types and scopes
+alwaysApply: true
+---
+
+# Commits
+
+Use Conventional Commits: `<type>(<scope>): <description>`
+
+**Types:** `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `ci`, `build`, `revert`
+
+**Scopes:** `app`, `feature/<name>`, `firebase`, `docs`, `test`, `core`, `ci`
+
+Examples:
+
+- `feat(feature/auth): add login provider and use cases`
+- `fix(firebase): map Firestore permission-denied to Failure`
+- `docs(feature/profile): add screen flow for profile page`

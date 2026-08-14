@@ -1,0 +1,16 @@
+---
+description: go_router Navigation 2.0 conventions
+globs:
+  - "**/routing/**"
+  - "**/*_route*.dart"
+  - "**/app_router*.dart"
+alwaysApply: false
+---
+
+# go_router
+
+- Centralize routes in `lib/src/routing/app_router.dart` (+ `app_routes.dart`).
+- Prefer named routes; avoid hard-coded path strings in widgets when a name exists.
+- Auth redirects belong in router `redirect`, not ad-hoc navigation from deep widgets.
+- `context.go()` replaces stack; `context.push()` pushes.
+- Feature screens register via the central router — avoid scattered `MaterialPageRoute`.

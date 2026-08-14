@@ -1,0 +1,17 @@
+---
+description: Feature-wise Clean Architecture layer boundaries
+globs: lib/src/features/**
+alwaysApply: false
+---
+
+# Clean Architecture
+
+```text
+lib/src/features/<feature>/{presentation,domain,data}/
+```
+
+- **presentation** → domain only (screens, widgets, Riverpod providers).
+- **domain** → no Flutter UI, no Firebase (entities, abstract repositories, use cases).
+- **data** → implements domain repositories; owns Firebase datasources and DTOs.
+- Shared code: `lib/src/shared/`, `services/`, `theme/`, `routing/`.
+- Never import `data/` from `presentation/` or Firebase packages from `domain/` / `presentation/`.
